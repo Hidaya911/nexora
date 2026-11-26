@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-obsidian: #111114;
+    --bg-charcoal: #18181d;
+    --bg-alabaster: #f4f2ee;
+    --bg-sand: #eae6df;
+    --accent-violet: #a78bfa;
+    --accent-teal: #2dd4bf;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #111114;
+    color: #ffffff;
+  }
+
+  body {
+    overflow-x: hidden;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+/* Smooth editorial light washes instead of grid squares */
+.bg-hero-editorial {
+  background:
+    radial-gradient(ellipse 65% 50% at 78% 22%, rgba(167, 139, 250, 0.14), transparent 70%),
+    radial-gradient(ellipse 50% 45% at 15% 85%, rgba(45, 212, 191, 0.07), transparent 70%),
+    linear-gradient(180deg, #121216 0%, #0e0e12 100%);
+}
+
+.bg-process-editorial {
+  background:
+    radial-gradient(ellipse 70% 45% at 50% 0%, rgba(255, 255, 255, 0.85), transparent 72%),
+    linear-gradient(180deg, #f5f3ef 0%, #efece6 100%);
+}
